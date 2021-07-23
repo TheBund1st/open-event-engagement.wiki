@@ -8,6 +8,6 @@
 * [[活动报名规格|event-registration-specification]]
 
 **后置条件**
-* [活动可交互规格](../specifications/event-engagement-specification)
+* [活动可交互规格](event-engagement-specification)
 
 

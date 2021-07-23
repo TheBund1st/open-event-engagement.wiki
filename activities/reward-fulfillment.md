@@ -5,7 +5,7 @@
 奖励发放
 
 **前置条件**  
-* [奖励发放规格](../specifications/reward-fulfillment-specification.md)
+* [奖励发放规格](reward-fulfillment-specification)
 
 **后置条件**
 * （个人级别）若奖励发放出现故障时，该奖励发放对用户已启动

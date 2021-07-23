@@ -5,7 +5,7 @@
 任务启动规格
 
 **组成**
-* [活动可交互规格](event-engagement-specification.md)
+* [活动可交互规格](event-engagement-specification)
 * （全局级别）该任务所处阶段当前已解锁
 * （个人级别）用户已解锁该任务启动条件
 * （个人级别）用户尚未开启该任务
