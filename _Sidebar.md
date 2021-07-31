@@ -2,9 +2,10 @@
   * 两分钟了解open-engage
   * 十五分钟了解open-engage
 * 文档
-  * 活动
-    * [活动报名](event-registration)
-    * [任务启动](task-start)
-    * [任务完成确认](task-end-confirmation)
-    * [奖励发放](reward-fulfillment)
-  
+  * 用例
+    * [活动报名](活动报名)
+    * [任务完成](任务完成)
+    * [奖励发放](奖励发放)
+    * 【扩展】[任务进度追踪](任务进度追踪)    
+    * 【扩展】[任务开启](任务开启)
+     
