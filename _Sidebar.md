@@ -1,5 +1,5 @@
 * 简介
-  * [两分钟了解Open Event Engagement](两分钟了解Open Event Engagement)
+  * [两分钟了解Open Event Engagement](两分钟了解Open-Event-Engagement)
   * 十五分钟了解open-engage
 * 文档
   * 角色
